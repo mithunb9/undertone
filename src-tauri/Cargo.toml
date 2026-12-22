@@ -1,0 +1,17 @@
+[package]
+name = "undertone"
+version = "0.1.0"
+description = "Local push-to-talk dictation for macOS"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/mithunb9/undertone"
+publish = false
+
+[lib]
+name = "undertone_lib"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+tauri = "2"

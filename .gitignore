@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+src-tauri/gen/schemas/
+.DS_Store
+*.log
+.env*
+
+# models and recordings stay on the machine
+models/
+*.gguf
+*.wav
