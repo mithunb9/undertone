@@ -1,0 +1,25 @@
+:root {
+  --bg-surface: #131312;
+  --text-primary: #f2f2ec;
+  --accent: #52a9fe;
+  --font-mono: "Berkeley Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+#pill {
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: 500 13px/18px var(--font-mono);
+  user-select: none;
+}
